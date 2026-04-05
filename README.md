@@ -55,5 +55,4 @@ Customize the application dependencies mentioned below on AWS EC2 instance and c
 3. Browse web application from public internet browser using domain name and verify that page loaded.
 
 
-# Deploy-Scalable-VPC-Architecture-on-AWS-Cloud
-# Deploy-Scalable-VPC-Architecture-on-AWS-Cloud
+
